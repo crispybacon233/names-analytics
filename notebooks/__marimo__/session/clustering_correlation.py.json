@@ -1,0 +1,95 @@
+{
+  "version": "1",
+  "metadata": {
+    "marimo_version": "0.19.11"
+  },
+  "cells": [
+    {
+      "id": "vblA",
+      "code_hash": "dfc5a50332a44a74cc13f57fb7eb85b9",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><h1 id=\"correlation\">Correlation</h1></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "lEQa",
+      "code_hash": "95791e4afad2448c3fff2e3cec3af805",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><span class=\"paragraph\">There are 115,164 unique names in the dataset, which is too many. Calculating correlations would be computationally heavy. Reducing the number of unique names could help significantly. Using a 90 percent quantile, we can reduce the number by a factor of 10.</span></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "Xref",
+      "code_hash": "548607720bf9ad350b3d408d1411465c",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><span class=\"paragraph\">After filter for top 10 percent, there are 11,517 remaining names.</span></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "Hbol",
+      "code_hash": "773324ddd26ab76fbbf1ff1420bcb373",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "MJUe",
+      "code_hash": "824594ea65e9dbd5197f90ddb6676274",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "bkHC",
+      "code_hash": "3883e4e09e9f57d490cfff45fce76a46",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "PKri",
+      "code_hash": "5e36c69acfc9ef8ff5ff905616292706",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "SFPL",
+      "code_hash": "1d24cf9072a63035d1040f3ff914a8d6",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "BYtC",
+      "code_hash": "777b6e706d78678de32d506bf42472e7",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "RGSE",
+      "code_hash": "97d349e9c05f768f0bd84b58d6eb4b8f",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "Kclp",
+      "code_hash": "9d84126c15279b3b166179b800f88cf4",
+      "outputs": [],
+      "console": []
+    }
+  ]
+}
